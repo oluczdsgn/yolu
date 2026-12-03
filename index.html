@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>YOLU | Guia de marca</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@500&family=Mulish:wght@400;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--vinho:#87003a;--creme:#f2e5c5;--amar:#fdf733;--lar:#ff6e01;--verm:#860200;--marrom:#4d1401;--bege:#deb891;--ease:cubic-bezier(.2,.8,.2,1)}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;overflow:hidden;background:#000;font-family:Mulish,sans-serif;-webkit-tap-highlight-color:transparent}
+h1,h2,.d{font-family:Mulish,sans-serif;text-transform:uppercase;line-height:1;font-weight:900;letter-spacing:-.01em}
+.s{position:fixed;inset:0;display:flex;flex-direction:column;justify-content:center;gap:2.2vh;padding:clamp(76px,11vh,110px) clamp(20px,7vw,110px) 110px;overflow:auto;opacity:0;visibility:hidden;transform:translateX(7%) scale(.97);transition:opacity .7s var(--ease),transform .8s var(--ease),visibility 0s .8s}
+.s.on{opacity:1;visibility:visible;transform:none;transition-delay:0s}
+.s.past{transform:translateX(-7%) scale(.97)}
+.r{opacity:0;transform:translateY(34px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.on .r{opacity:1;transform:none;transition-delay:calc(var(--i,0)*.13s + .3s)}
+.k{background:#000;color:#fff}.w{background:#fff;color:#000}
+.tag{display:inline-block;align-self:flex-start;font:800 clamp(12px,1.6vw,16px) Mulish;text-transform:uppercase;letter-spacing:.14em;opacity:.7}
+.tag b{font-weight:inherit;color:inherit}
+.big{font-size:clamp(30px,6vw,90px)}
+.mid{font-size:clamp(22px,3.6vw,54px)}
+.txt{font-size:clamp(15px,1.8vw,22px);line-height:1.55;max-width:62ch}
+.bd{font-weight:900}
+.hl{font-weight:900;display:inline-block;cursor:pointer;border-bottom:.12em solid currentColor;transition:transform .35s var(--ease),background .35s,color .35s}
+.hl:hover{transform:translateY(-4px) rotate(-2deg) scale(1.05);background:#000;color:#fff}.sub{font-size:clamp(20px,7.5vw,110px);white-space:nowrap;font-weight:900;text-transform:uppercase;line-height:1}.sub .hl{border:0;margin-right:.1em;padding:0 .08em}.thin{font-family:"DM Sans",Mulish,sans-serif;font-weight:500;letter-spacing:-.01em}
+.t3{display:grid;gap:3vh}.t3 p{font-weight:900;font-size:clamp(20px,3.4vw,46px);line-height:1.15;border-top:2px solid currentColor;padding-top:1.6vh;display:flex;gap:.8em}
+.t3 p i{font:normal 400 .6em Mulish;opacity:.6}
+.pil{display:grid;gap:2.4vh}.pil div{border-top:2px solid currentColor;padding-top:1.4vh;display:grid;grid-template-columns:auto 1fr;gap:.3em 2.5vw;align-items:baseline}
+.pil h2{font-size:clamp(28px,5vw,72px);transition:transform .4s var(--ease)}.pil div:hover h2{transform:translateX(14px)}
+.pil span{grid-column:2;font-size:clamp(16px,2.4vw,32px)}.pil em{font:normal 400 clamp(14px,2vw,24px) Mulish;opacity:.6}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:5vw}
+.spec{border:2px solid currentColor;padding:3vh 2vw;margin-bottom:2vh}.spec .a{font-size:clamp(60px,10vw,150px);line-height:1}
+.sw{position:fixed;inset:0;display:grid;grid-template-columns:repeat(4,1fr);grid-template-rows:repeat(2,1fr)}
+.sw div{display:flex;align-items:flex-end;padding:clamp(14px,2vw,28px);font:800 clamp(18px,3vw,42px) Mulish;text-transform:uppercase;transform:scale(.6);opacity:0;transition:.7s var(--ease);transition-delay:calc(var(--i)*.07s + .2s);position:relative;overflow:hidden}
+.on .sw div{transform:none;opacity:1}.sw div:hover{transform:scale(1.04);z-index:2;box-shadow:0 0 40px #0006}
+.s.full{padding:0}
+.logo{position:relative;z-index:2;width:min(70vw,560px);margin:auto;transform:translate(var(--tx,0px),var(--ty,0px)) scale(var(--sc,1));transition:transform .35s var(--ease);cursor:pointer}
+.logo:hover{--sc:1.08}.bgw{position:absolute;inset:0;transition:transform .5s var(--ease)}
+.logo img,.bgf{display:block;width:100%}
+.bgf{position:absolute;width:min(210vw,1700px);left:50%;top:50%;margin:0;opacity:.35;animation:spin 40s linear infinite}
+@keyframes spin{to{transform:translate(-50%,-50%) rotate(360deg)}}
+.bgf{transform:translate(-50%,-50%)}
+.var{position:fixed;inset:0;display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:1fr;grid-auto-flow:dense}
+.var div{display:grid;place-items:center;transform:scale(.5);opacity:0;transition:.7s var(--ease);transition-delay:calc(var(--i)*.07s + .2s);overflow:hidden}
+.on .var div{transform:none;opacity:1}.var div:hover{transform:scale(1.05);z-index:2}
+.m{background:currentColor;-webkit-mask:var(--u) center/contain no-repeat;mask:var(--u) center/contain no-repeat}
+.var img{width:62%;max-height:70%;object-fit:contain;transition:transform .5s var(--ease)}.var div:hover img{transform:rotate(-6deg) scale(1.1)}
+.sh{position:absolute;width:clamp(90px,20vw,260px);aspect-ratio:1;transition:transform .5s var(--ease),opacity .8s;opacity:0}
+.on .sh{opacity:1}.sh img{width:100%;height:100%;object-fit:contain;display:block;transition:transform .4s var(--ease)}.sh:hover img{transform:scale(1.25) rotate(25deg)}
+.app{position:fixed;inset:0;display:grid;gap:0}
+.app img{width:100%;height:100%;object-fit:cover;display:block;min-height:0;transform:scale(1.15);transition:transform 1.4s var(--ease)}
+.on .app img{transform:none}.app img:hover{transform:scale(1.05)}
+.cap{position:fixed;left:clamp(16px,4vw,50px);bottom:96px;z-index:3;color:#fff;text-shadow:0 0 14px #000a;font:800 13px Mulish;text-transform:uppercase;letter-spacing:.1em}
+.idx{display:grid;grid-template-columns:1fr 1fr;column-gap:5vw}
+.idx a{color:inherit;text-decoration:none;display:flex;align-items:baseline;gap:1.2em;padding:1.3vh 0;border-bottom:1px solid #4d140133;font-weight:800;text-transform:uppercase;font-size:clamp(15px,2vw,26px);transition:padding .4s var(--ease),color .3s}
+.idx a i{font:normal 800 .55em Mulish;opacity:.5;min-width:2em}
+.idx a::after{content:"→";margin-left:auto;opacity:0;transform:translateX(-12px);transition:.4s var(--ease)}
+.idx a:hover{padding-left:18px;color:var(--vinho)}.idx a:hover::after{opacity:1;transform:none}
+#hn{pointer-events:auto;cursor:pointer;border-bottom:2px solid #fff;padding-bottom:2px}
+#cr{position:fixed;left:-50px;top:-50px;width:18px;height:18px;border-radius:50%;background:#fff;mix-blend-mode:difference;pointer-events:none;z-index:100;transform:translate(-50%,-50%);transition:width .25s var(--ease),height .25s var(--ease)}
+#cr.h{width:56px;height:56px}#cr.c{width:10px;height:10px}
+.rp{position:fixed;width:20px;height:20px;border:2px solid #fff;border-radius:50%;pointer-events:none;z-index:99;mix-blend-mode:difference;transform:translate(-50%,-50%);animation:rp .65s ease-out forwards}
+@keyframes rp{to{transform:translate(-50%,-50%) scale(4.5);opacity:0}}
+@media(pointer:fine){*{cursor:none!important}}@media(pointer:coarse){#cr{display:none}}
+@media(max-width:700px){.idx{grid-template-columns:1fr}}
+#hd{position:fixed;inset:0 0 auto 0;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:20px clamp(16px,4vw,50px);color:#fff;mix-blend-mode:difference;pointer-events:none;font:700 12px Mulish;text-transform:uppercase;letter-spacing:.1em}
+#hd .d{font-size:24px;letter-spacing:.04em}
+#nv{position:fixed;inset:auto 0 0 0;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:20px clamp(16px,4vw,50px) calc(20px + env(safe-area-inset-bottom));color:#fff;mix-blend-mode:difference;pointer-events:none}
+#nv button{pointer-events:auto;width:60px;height:60px;border-radius:50%;border:2px solid #fff;background:none;color:#fff;font-size:26px;cursor:pointer;transition:.3s var(--ease)}
+#nv button:hover{background:#fff;color:#000;transform:scale(1.12)}#nv button:disabled{opacity:.25;pointer-events:none}
+#pb{position:fixed;left:0;bottom:0;height:5px;background:#fff;mix-blend-mode:difference;z-index:11;transition:width .6s var(--ease)}
+@media(max-width:700px){.two{grid-template-columns:1fr}.sw{grid-template-columns:repeat(2,1fr);grid-template-rows:repeat(4,1fr)}.var{grid-template-columns:repeat(3,1fr)}#hd span:nth-child(2){display:none}#nv button{width:52px;height:52px}.cap{bottom:90px}}
+</style>
+</head>
+<body>
+<div id="hd"><span class="d">Yolu</span><span id="ht"></span><span id="hn"></span></div>
+
+<section class="s k" data-t="Nome do projeto" style="align-items:center;text-align:center"><h1 class="r" style="font-size:clamp(30px,7vw,110px)">Guia de marca</h1></section>
+
+<section class="s w" data-t="Significado do nome">
+<span class="tag r"><b>01 Significado</b></span>
+<h2 class="r big">Significado do nome</h2>
+<p class="r sub"><span class="hl">You,</span> <span class="hl">One</span> <span class="hl">e Us.</span></p>
+<p class="r txt" style="font-size:clamp(17px,2.4vw,32px)">O nome YOLU vem da sonoridade e a combinação de três palavras. Cada uma representa uma parte importante da essência da marca: <span class="hl">o indivíduo, a união e o coletivo</span>.</p>
+</section>
+
+<section class="s k" data-t="You, One, Us">
+<span class="tag r"><b>You · One · Us</b></span>
+<div class="t3">
+<p class="r"><i>01</i>You representa cada pessoa, ideia ou cliente que faz parte de um projeto.</p>
+<p class="r"><i>02</i>One simboliza a individualidade, a identidade e a visão de cada criativo.</p>
+<p class="r"><i>03</i>Us representa a união de duas mentes que compartilham referências, experiências e vontade de criar.</p>
+</div>
+</section>
+
+<section class="s w" data-t="Conceito" style="text-align:center;align-items:center">
+<p class="r thin" style="font-size:clamp(20px,3.4vw,50px);line-height:1.25;max-width:26em">A marca YOLU traduz a ideia de que duas perspectivas podem trabalhar juntas para construir algo único. É a conexão entre pessoas, criatividade e movimento, transformando diferentes ideias em uma mesma linguagem visual</p>
+</section>
+
+<section class="s k" data-t="Pilares da marca">
+<span class="tag r"><b>Pilares da marca</b></span>
+<div class="pil">
+<div class="r"><em>01.</em><h2>Movimento</h2><span>Ritmo, dinâmica e transformação.</span></div>
+<div class="r"><em>02.</em><h2>Expressão</h2><span>Personalidade e identidade</span></div>
+<div class="r"><em>03.</em><h2>Experimentação</h2><span>Curiosidade e novas possibilidades</span></div>
+<div class="r"><em>04.</em><h2>Colaboração</h2><span>Duas perspectivas, uma criação</span></div>
+</div>
+</section>
+
+<section class="s w" data-t="Tipografia" style="justify-content:flex-start">
+<span class="tag r"><b>Tipografia</b></span>
+<h2 class="r mid">Tipografia: Roketto + Muli</h2>
+<div class="two">
+<div class="r"><p class="txt">A Roketto foi escolhida para dar personalidade ao logo da YOLU. Ela traz um visual diferente, descontraído e com movimento, características que combinam com a energia dos criativos que criam e gostam de experimentar e encontrar novas maneiras de contar histórias.</p></div>
+<div class="r"><p class="txt">Para acompanhar essa personalidade, a Muli entra nos textos complementares com uma proposta mais leve e simples. Ela ajuda a manter a comunicação clara e agradável, criando um equilíbrio com a presença mais expressiva da Roketto.</p></div>
+</div>
+<p class="r txt" style="max-width:none">Juntas, as duas fontes traduzem bem o jeito da YOLU: uma marca que gosta de explorar novas possibilidades, mas sem deixar de lado a clareza e o cuidado em cada detalhe. É essa mistura de personalidade e simplicidade que queremos levar para toda a identidade visual.</p>
+</section>
+
+<section class="s" data-t="Sobre as cores" style="background:var(--creme);color:var(--marrom);justify-content:flex-start">
+<h2 class="r big" style="color:var(--vinho)">Sobre as cores</h2>
+<div class="two">
+<p class="r txt">A paleta foi pensada para trazer energia, personalidade e liberdade criativa, a combinação de cores intensas com tons mais suaves cria algumas nuances interessantes, mas que consegue ser equilibrada e agradável de olhar.</p>
+<p class="r txt">O vinho (<b>#87003a</b>) e o vermelho escuro (<b>#860200</b>) trazem força e presença, enquanto o laranja (<b>#ff6e01</b>) e o amarelo vibrante (<b>#fdf733</b>) adicionam energia, movimento e um toque de rebeldia, são cores que ajudam a expressar um lado experimental da marca.</p>
+<p class="r txt">Para equilibrar essa intensidade, entram os tons de creme (<b>#f2e5c5</b>), marrom (<b>#4d1401</b>) e bege (<b>#deb891</b>), que deixam a paleta mais acolhedora e criam boas possibilidades de combinação.</p>
+<p class="r txt">O resultado é uma identidade que mistura contrastes, sem perder a harmonia. Uma paleta com espaço para experimentar, criar diferentes composições e dar à YOLU uma presença visual própria e reconhecível.</p>
+</div>
+</section>
+
+<section class="s full" data-t="Demonstração de cores"><div class="sw">
+<div style="--i:0;background:#87003a;color:#f2e5c5">#87003a</div>
+<div style="--i:1;background:#f2e5c5;color:#4d1401">#f2e5c5</div>
+<div style="--i:2;background:#fdf733;color:#4d1401">#fdf733</div>
+<div style="--i:3;background:#ff6e01;color:#4d1401">#ff6e01</div>
+<div style="--i:4;background:#860200;color:#f2e5c5">#860200</div>
+<div style="--i:5;background:#4d1401;color:#f2e5c5">#4d1401</div>
+<div style="--i:6;background:#f2e5c5;color:#4d1401">#f2e5c5</div>
+<div style="--i:7;background:#deb891;color:#4d1401">#deb891</div>
+</div></section>
+
+<section class="s full" data-t="Logo" style="background:var(--vinho);overflow:hidden">
+<div class="bgw"><img class="bgf" data-img="Forma logo.png" alt=""></div>
+<div class="logo"><img data-img="Logo-Yolu.png" alt="Logo Yolu"></div>
+</section>
+
+<section class="s full" data-t="Logo e variações"><div class="var" id="var"></div></section>
+
+<section class="s full" data-t="Formas" id="formas" style="background:var(--marrom);overflow:hidden"></section>
+
+<!--APPS-->
+
+<section class="s" id="t12" data-t="Presença" style="background:var(--vinho);color:var(--creme)">
+<p class="r thin" style="font-size:clamp(22px,4.2vw,60px);line-height:1.2">A YOLU tem potencial para construir uma presença marcante e reconhecível, traduzindo sua essência em cada ponto de contato com o público.</p>
+</section>
+
+<section class="s" data-t="Branding" style="background:var(--amar);color:var(--marrom)">
+<p class="r thin" style="font-size:clamp(20px,3.4vw,50px);line-height:1.25">Seu branding parte da união de duas mentes criativas, diferentes perspectivas e uma vontade em comum de experimentar. Essa ideia se reflete na identidade visual, que combina tipografia expressiva, cores vibrantes e uma linguagem gráfica dinâmica.</p>
+</section>
+
+<section class="s" data-t="Universo visual" style="background:var(--lar);color:var(--marrom)">
+<p class="r thin" style="font-size:clamp(20px,3.4vw,50px);line-height:1.25">Mais do que representar um estúdio de edição e motion, a marca tem espaço para desenvolver um universo visual próprio, criar conexões e mostrar que sua criatividade vai muito além da tela.</p>
+</section>
+
+<section class="s" data-t="Obrigado" style="background:var(--marrom);color:var(--amar);align-items:center;text-align:center">
+<h2 class="r bd" style="font-size:clamp(40px,12.5vw,230px);font-family:Mulish">Obrigado</h2>
+</section>
+
+<section class="s" data-t="Índice" style="background:var(--creme);color:var(--marrom);justify-content:flex-start">
+<h2 class="r big" style="color:var(--vinho)">Índice</h2>
+<nav class="idx r" id="idx"></nav>
+</section>
+
+<div id="cr"></div><div id="pb"></div>
+<div id="nv"><button id="pv" aria-label="Anterior">←</button><button id="nx" aria-label="Próxima">→</button></div>
+
+<script>
+const B='https://raw.githubusercontent.com/oluczdsgn/yolu/main/Png/';
+const U=f=>B+encodeURI(f);
+/* aplicações */
+const AP=[[['Caneca_mini.jpg','Cartao_mini.jpg'],'Caneca e cartão'],[['Eco Bag_mini.jpg'],'Eco bag'],[['Envelope_mini.jpg','mousepad_mini.jpg'],'Envelope e mousepad'],[['Mac_mini.jpg'],'Mac'],[['Palco_mini.jpg'],'Palco'],[['Poster_mini.jpg','camiseta_mini.jpg'],'Pôster e camiseta'],[['Toca Mockup_mini.jpg'],'Toca mockup']];
+let h='';
+AP.forEach(([im,t])=>{h+=`<section class="s full" data-t="Aplicações: ${t}"><div class="app" style="grid-template-columns:repeat(${im.length},1fr)">${im.map(f=>`<img data-img="${f}" alt="${t}">`).join('')}</div><span class="cap">Aplicações · ${t}</span></section>`});
+document.body.innerHTML=document.body.innerHTML.replace('<!--APPS-->',h);
+document.querySelectorAll('[data-img]').forEach(i=>i.src=U(i.dataset.img));
+/* variações do logo */
+const C=['#87003a','#f2e5c5','#fdf733','#ff6e01','#860200','#4d1401','#deb891'];
+const V=[[0,1,2,2],[1,5,1,1],[2,4,1,1],[3,5,1,1],[4,1,2,1],[5,2,1,1],[6,0,1,1],[1,0,1,2],[0,3,1,1],[3,0,1,1],[2,5,2,1],[5,6,1,1],[4,2,1,1],[6,4,1,1],[3,1,1,1],[0,2,1,1]];
+document.getElementById('var').innerHTML=V.map(([b,f,c,r],i)=>`<div style="--i:${i};background:${C[b]};color:${C[f]};grid-column:span ${c};grid-row:span ${r}"><img src="${U('Logo-Yolu.png')}" alt="Logo Yolu" style="filter:url(#f${f})"></div>`).join('');
+const hx=c=>[1,3,5].map(i=>(parseInt(c.substr(i,2),16)/255).toFixed(3));
+document.body.insertAdjacentHTML('beforeend',`<svg width="0" height="0" style="position:absolute">${C.map((c,i)=>{const[r,g,b]=hx(c);return `<filter id="f${i}" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="0 0 0 0 ${r} 0 0 0 0 ${g} 0 0 0 0 ${b} 0 0 0 1 0"/></filter>`}).join('')}</svg>`);
+/* formas */
+const P=[[4,10],[40,4],[72,12],[10,52],[46,48],[76,55]],FC=['#ff6e01','#ff6e01','#ff6e01','#ff6e01','#ff6e01','#ff6e01'];
+document.getElementById('formas').innerHTML=P.map(([x,y],i)=>`<div class="sh" data-k="${i}" data-d="${(i%3+1)*14}" style="left:${x}%;top:${y}%;transition-delay:${i*.1}s"><img src="${U('Forma '+(i+1)+'.png')}" alt="" style="filter:url(#f3)"></div>`).join('');
+const fs=document.getElementById('formas');
+const mv=(x,y)=>{const a=(x/innerWidth-.5),b=(y/innerHeight-.5);fs.querySelectorAll('.sh').forEach(e=>{const d=+e.dataset.d;e.style.transform=`translate(${-a*d*6}px,${-b*d*6}px)`})};
+fs.addEventListener('mousemove',e=>mv(e.clientX,e.clientY));
+fs.addEventListener('touchmove',e=>mv(e.touches[0].clientX,e.touches[0].clientY),{passive:true});
+/* navegação */
+const S=[...document.querySelectorAll('.s')];let c=0;
+S.forEach(s=>[...s.querySelectorAll('.r')].forEach((e,i)=>e.style.setProperty('--i',i)));
+document.getElementById('idx').innerHTML=S.map((s,i)=>`<a href="#${i+1}" data-g="${i}"><i>${String(i+1).padStart(2,'0')}</i>${s.dataset.t}</a>`).join('');
+const pad=n=>String(n).padStart(2,'0');
+function go(n){n=Math.max(0,Math.min(S.length-1,n));c=n;
+S.forEach((s,i)=>{s.classList.toggle('on',i==n);s.classList.toggle('past',i<n)});
+document.getElementById('ht').textContent=S[n].dataset.t;
+document.getElementById('hn').textContent=pad(n+1)+' / '+S.length;
+document.getElementById('pv').disabled=n==0;document.getElementById('nx').disabled=n==S.length-1;
+document.getElementById('pb').style.width=(n+1)/S.length*100+'%';
+history.replaceState(null,'','#'+(n+1))}
+document.getElementById('pv').onclick=()=>go(c-1);
+document.getElementById('nx').onclick=()=>go(c+1);
+document.addEventListener('keydown',e=>{if(['ArrowRight','ArrowDown','PageDown',' '].includes(e.key)){e.preventDefault();go(c+1)}if(['ArrowLeft','ArrowUp','PageUp'].includes(e.key)){e.preventDefault();go(c-1)}});
+let tx=0,ty=0;
+document.addEventListener('touchstart',e=>{tx=e.touches[0].clientX;ty=e.touches[0].clientY},{passive:true});
+document.addEventListener('touchend',e=>{const dx=e.changedTouches[0].clientX-tx,dy=e.changedTouches[0].clientY-ty;if(Math.abs(dx)>60&&Math.abs(dx)>Math.abs(dy)*1.5)go(c+(dx<0?1:-1))});
+document.getElementById('idx').addEventListener('click',e=>{const a=e.target.closest('a');if(a){e.preventDefault();go(+a.dataset.g)}});
+go((parseInt(location.hash.slice(1))||1)-1);
+
+/* indice pelo numero */
+document.getElementById('hn').onclick=()=>go(S.length-1);
+/* cursor redondo e clique */
+const cr=document.getElementById('cr');
+addEventListener('pointermove',e=>{cr.style.left=e.clientX+'px';cr.style.top=e.clientY+'px';cr.classList.toggle('h',!!e.target.closest('a,button,.hl,#hn,.sh,.logo'))});
+addEventListener('pointerdown',e=>{cr.classList.add('c');const r=document.createElement('div');r.className='rp';r.style.left=e.clientX+'px';r.style.top=e.clientY+'px';document.body.appendChild(r);setTimeout(()=>r.remove(),700)});
+addEventListener('pointerup',()=>cr.classList.remove('c'));
+/* logo magnetica */
+const lg=S.find(x=>x.dataset.t=='Logo'),lo=lg.querySelector('.logo'),bw=lg.querySelector('.bgw');
+const cl=v=>Math.max(-60,Math.min(60,v));
+lg.addEventListener('pointermove',e=>{const a=e.clientX-innerWidth/2,b=e.clientY-innerHeight/2;lo.style.setProperty('--tx',cl(a*.1)+'px');lo.style.setProperty('--ty',cl(b*.1)+'px');bw.style.transform=`translate(${-a*.15}px,${-b*.15}px)`});
+lg.addEventListener('pointerleave',()=>{lo.style.setProperty('--tx','0px');lo.style.setProperty('--ty','0px');bw.style.transform=''});
+</script>
+</body>
+</html>
